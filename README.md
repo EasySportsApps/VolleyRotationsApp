@@ -2,7 +2,7 @@
 
 ## <img src="https://img.icons8.com/ios-filled/24/000000/internet.png"/> Online access to VolleyRotationsApp
 
-[VolleyRotationsApp v2.0](https://connect.posit.cloud/EasySportsApps/content/01a29d26-25d1-7ac6-c4d8-053e27e4ba30)
+[VolleyRotationsApp v2.0](https://easysportsapps-volley-rotations-app.share.connect.posit.cloud/)
 
 ## <img src="https://img.icons8.com/ios-filled/24/000000/youtube--v1.png"/> How to use VolleyRotationsApp in 1 minute
 
